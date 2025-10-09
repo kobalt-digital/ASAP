@@ -1,5 +1,9 @@
 @import 'tailwindcss';
 
+.sos-button {
+    background: linear-gradient(180deg, #B91C1C 0%, #8B0303 100%);
+}
+
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 @source '../**/*.blade.php';
@@ -25,9 +29,8 @@
     --color-yellow-200: #fdd6ae;
     --color-yellow-500: #f9c200;
 
-    --font-caveat: 'Caveat', cursive;
-}
+    --color-white: #ffffff;
 
-* {
-    color: var(--color-red-500);
+    --font-caveat: 'Caveat', cursive;
+    --font-inter: 'Inter', sans-serif;
 }

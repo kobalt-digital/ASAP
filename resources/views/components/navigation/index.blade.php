@@ -1,5 +1,5 @@
 <nav class="h-24">
-    <ul class="flex justify-between items-center">
+    <ul class="flex justify-between items-cente">
         <x-navigation.item route="home" position="left">
             <x-icons.home />
         </x-navigation.item>
