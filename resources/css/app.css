@@ -8,4 +8,20 @@
 @theme {
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-red-500: #d11301;
+    --color-orange-500: #f68562;
+    --color-purple-500: #b9a3d7;
+    
+    --color-pink-300: #ffe4ff;
+    --color-pink-500: #ffaea6;
+    --color-pink-600: #f39aac;
+    --color-pink-700: #e105ab;
+    
+    --color-blue-100: #d6e8f7;
+    --color-blue-500: #3338a4;
+
+    --color-yellow-100: #ffffe3;
+    --color-yellow-200: #fdd6ae;
+    --color-yellow-500: #f9c200;
 }
