@@ -1,5 +1,6 @@
 @props([
-    'title'
+    'title',
+    'hideHeader' => false
 ])
 
 <!DOCTYPE html>
@@ -29,7 +30,9 @@
     </head>
     <body class="bg-pink-300 min-h-screen">
         <div class="flex flex-col min-h-screen">
-            <x-header :title="$title" />
+            @if (!$hideHeader)
+                <x-header :title="$title" />
+            @endif
 
             <div class="flex-1 flex flex-col">
                 {{ $slot }}

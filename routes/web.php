@@ -1,11 +1,16 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\SosController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\CallSomeoneController;
 
 Route::get('/', function () {
     return view('home');
 })->name('home');
+
+Route::get('/call-someone', [CallSomeoneController::class, 'index'])
+    ->name('call-someone');
 
 Route::get('/contacts', [ContactController::class, 'index'])->name('contacts');
 Route::get('/contacts/create',  [ContactController::class, 'create'])->name('contacts.create');
