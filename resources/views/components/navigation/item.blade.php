@@ -4,7 +4,7 @@
 ])
 
 @php
-    $isActive = request()->route()->getName() === $route;
+    $isActive = str_contains(request()->route()->getName(), $route);
     $baseClasses = 'p-4 w-full flex justify-center items-center';
     $bgClass = $isActive ? 'bg-pink-300' : 'bg-orange-500';
     
@@ -12,9 +12,9 @@
     $roundedClass = '';
     if (!$isActive && $position) {
         $activeRoute = request()->route()->getName();
-        if ($position === 'left' && $activeRoute === 'contacts') {
+        if ($position === 'left' && str_contains($activeRoute, 'contacts')) {
             $roundedClass = 'rounded-tr-lg'; // Top right corner rounded (faces contacts)
-        } elseif ($position === 'right' && $activeRoute === 'contacts') {
+        } elseif ($position === 'right' && str_contains($activeRoute, 'contacts')) {
             $roundedClass = 'rounded-tl-lg'; // Top left corner rounded (faces contacts)
         } elseif ($position === 'center' && $activeRoute === 'settings') {
             $roundedClass = 'rounded-tr-lg'; // Top right corner rounded (faces settings)
