@@ -17,6 +17,7 @@ Route::get('/contacts/create',  [ContactController::class, 'create'])->name('con
 Route::post('/contacts/create', [ContactController::class, 'store'])->name('contacts.store');
 Route::delete('/contacts/{contact}', [ContactController::class, 'destroy'])->name('contacts.destroy');
 
+Route::get('/alarm', [\App\Http\Controllers\AlarmController::class, 'index'])->name('alarm');
 
 Route::get('/settings', [\App\Http\Controllers\SettingController::class, 'index'])->name('settings');
 Route::post('/settings', [\App\Http\Controllers\SettingController::class, 'save'])->name('settings.save');
