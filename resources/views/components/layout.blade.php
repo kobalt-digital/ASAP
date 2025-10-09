@@ -1,3 +1,7 @@
+@props([
+    'title'
+])
+
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
     <head>
@@ -5,6 +9,10 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <title>{{ config('app.name', 'Laravel') }}</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -19,9 +27,11 @@
             </style>
         @endif
     </head>
-    <body class="bg-pink-500 min-h-screen">
+    <body class="bg-pink-300 min-h-screen">
         <div class="flex flex-col min-h-screen">
-            <div class="flex-1">
+            <x-header :title="$title" />
+
+            <div class="flex-1 flex flex-col">
                 {{ $slot }}
             </div>
     

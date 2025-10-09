@@ -6,7 +6,7 @@
 @php
     $isActive = request()->route()->getName() === $route;
     $baseClasses = 'p-4 w-full flex justify-center items-center';
-    $bgClass = $isActive ? 'bg-pink-500' : 'bg-orange-500';
+    $bgClass = $isActive ? 'bg-pink-300' : 'bg-orange-500';
     
     // Add rounded corners for inactive items next to active item
     $roundedClass = '';

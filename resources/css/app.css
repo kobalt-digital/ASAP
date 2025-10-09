@@ -24,4 +24,10 @@
     --color-yellow-100: #ffffe3;
     --color-yellow-200: #fdd6ae;
     --color-yellow-500: #f9c200;
+
+    --font-caveat: 'Caveat', cursive;
+}
+
+* {
+    color: var(--color-red-500);
 }
