@@ -10,6 +10,6 @@ Route::get('/contcts', function () {
     return view('contacts');
 })->name('contacts');
 
-Route::get('/settings', function () {
-    return view('settings');
-})->name('settings');
+
+Route::get('/settings', [\App\Http\Controllers\SettingController::class, 'index'])->name('settings');
+Route::post('/settings', [\App\Http\Controllers\SettingController::class, 'save'])->name('settings.save');
