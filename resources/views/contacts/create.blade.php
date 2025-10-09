@@ -1,4 +1,4 @@
-<x-layout title="Create Contact">
+<x-layout title="Maak contact">
     <div class="flex flex-col items-center w-full h-full flex-1 px-4">
         @if ($errors->any())
             <div class="bg-red-500 text-white rounded-md p-2 w-full my-8">

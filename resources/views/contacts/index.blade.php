@@ -1,4 +1,4 @@
-<x-layout title="Contacts">
+<x-layout title="Contacten">
     
     <div @class(['flex flex-col items-center h-full flex-1 relative', 'justify-center' => $contacts->isEmpty()])>
         @if ($contacts->isEmpty())
